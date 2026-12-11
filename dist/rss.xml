@@ -5,18 +5,24 @@
     <link>https://example.com</link>
     <description>クレーンゲームの新店舗情報を每日をお届け</description>
     <language>ja</language>
-    <lastBuildDate>Thu, 10 Dec 2026 10:13:37 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 03:01:20 GMT</lastBuildDate>
     <atom:link href="https://example.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title><![CDATA[12/11（金）BABY CUEトライアル日向店オープン！]]></title>
+      <link>https://prtimes.jp/main/html/rd/p/000000051.000090470.html</link>
+      <pubDate>Fri, 11 Dec 2026 03:01:20 GMT</pubDate>
+      <source>PR TIMES</source>
+    </item>
     <item>
       <title><![CDATA[クレーンプラネット高槻店が、12月10日に、改めてグランドオープン]]></title>
       <link>https://prtimes.jp/main/html/rd/p/000000015.000187004.html</link>
-      <pubDate>Thu, 10 Dec 2026 10:13:37 GMT</pubDate>
+      <pubDate>Wed, 09 Dec 2026 18:17:00 GMT</pubDate>
       <source>PR TIMES</source>
     </item>
     <item>
       <title><![CDATA[【JILL by JILL STUART】 名古屋タカシマヤ ゲートタワーモールにてPOPUP STOREをオープン｜12月12日（土）には中野 恵那さん来店イベントも開催]]></title>
       <link>https://prtimes.jp/main/html/rd/p/000001672.000009786.html</link>
-      <pubDate>Thu, 10 Dec 2026 10:13:37 GMT</pubDate>
+      <pubDate>Wed, 09 Dec 2026 16:45:00 GMT</pubDate>
       <source>PR TIMES</source>
     </item>
     <item>
@@ -221,12 +227,6 @@
       <title><![CDATA[元祖クレーンゲーム設置台数世界一の「エブリデイ行田店」にクレーンゲームスーパー2号店がオープン！2階フロア全体が10月30日（金）に「クレーンゲームスーパー」に大変身！]]></title>
       <link>https://prtimes.jp/main/html/rd/p/000000381.000024989.html</link>
       <pubDate>Wed, 28 Oct 2026 15:00:00 GMT</pubDate>
-      <source>PR TIMES</source>
-    </item>
-    <item>
-      <title><![CDATA[ファミリー向けアミューズメント施設「モーリーファンタジー」1日滞在型こどもの遊び場「のびっこジャンボ」島忠ホームズ寝屋川店に11月19日(木)グランドオープン！]]></title>
-      <link>https://prtimes.jp/main/html/rd/p/000001366.000060567.html</link>
-      <pubDate>Wed, 28 Oct 2026 10:30:00 GMT</pubDate>
       <source>PR TIMES</source>
     </item>
   </channel>
