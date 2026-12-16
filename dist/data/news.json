@@ -1,8 +1,14 @@
 {
   "newStore": [
     {
+      "title": "街の身近なエンターテインメント「タイトーFステーション ジョイパーク泉ヶ丘店」12月19日（土） グランドオープン！",
+      "date": "13時間前",
+      "url": "https://prtimes.jp/main/html/rd/p/000000889.000041970.html",
+      "source": "株式会社タイトー"
+    },
+    {
       "title": "横須賀市クレーンゲーム専門店「キャッチ・ミー横須賀店」2026年12月25日（金）13時グランドオープン",
-      "date": "20時間前",
+      "date": "2026年12月15日 17時00分",
       "url": "https://prtimes.jp/main/html/rd/p/000000001.000194453.html",
       "source": "株式会社アビバ"
     },
@@ -213,38 +219,44 @@
   ],
   "other": [
     {
+      "title": "遊びを、もっと楽しく。暮らしを、もっと豊かに。",
+      "date": "8時間前",
+      "url": "https://prtimes.jp/main/html/rd/p/000000011.000168870.html",
+      "source": "おたいちアミューズ株式会社"
+    },
+    {
       "title": "『酒処 鍋小屋 2027 supported by ダイショー』詳細決定 横浜赤レンガ倉庫にて1月16日（土）より開催 18種類の絶品ご当地鍋＆100種類超の日本酒を堪能",
-      "date": "39分前",
+      "date": "15時間前",
       "url": "https://prtimes.jp/main/html/rd/p/000000275.000023251.html",
       "source": "株式会社横浜赤レンガ"
     },
     {
       "title": "「ジャンプフェスタ2027」に「システムサービス」「アイピーフォー」が出展決定！",
-      "date": "1時間前",
+      "date": "16時間前",
       "url": "https://prtimes.jp/main/html/rd/p/000000484.000046259.html",
       "source": "システムサービス株式会社"
     },
     {
       "title": "総額2,000万円分のクーポンがその場で当たる！PrizeON限定「『PrizeON4周年』キャンペーン」『Prize ON』対象店舗にて12月18日（金）スタート",
-      "date": "2時間前",
+      "date": "17時間前",
       "url": "https://prtimes.jp/main/html/rd/p/000000855.000016101.html",
       "source": "株式会社セガ フェイブ"
     },
     {
       "title": "玩具紹介YouTuber「レオンチャンネル」が初プライズ化！全メンバーカラーのデザインを再現した「レオンチャンネル ぬいぐるみチャーム」を12月25日（金）よりモーリーファンタジー・PALOで展開開始",
-      "date": "3時間前",
+      "date": "18時間前",
       "url": "https://prtimes.jp/main/html/rd/p/000001426.000060567.html",
       "source": "株式会社イオンファンタジー"
     },
     {
       "title": "おうち時間をもっと癒やしのひとときに！もこもこボディの「ねむねむ羊ぬいぐるみ」がエブリデイ限定で登場！",
-      "date": "3時間前",
+      "date": "18時間前",
       "url": "https://prtimes.jp/main/html/rd/p/000000419.000024989.html",
       "source": "株式会社TOYO EVERYDAY HOLDINGS"
     },
     {
       "title": "【2026年冬休みお出かけスポット】年末年始はクレーンゲームのテーマパーク「エブリデイ」へ！冬休み・年末年始の営業情報を公開！",
-      "date": "3時間前",
+      "date": "18時間前",
       "url": "https://prtimes.jp/main/html/rd/p/000000431.000024989.html",
       "source": "株式会社TOYO EVERYDAY HOLDINGS"
     },
@@ -1189,21 +1201,16 @@
       "date": "2026年11月2日 11時30分",
       "url": "https://prtimes.jp/main/html/rd/p/000001374.000060567.html",
       "source": "株式会社イオンファンタジー"
-    },
-    {
-      "title": "TOPPANグループ、「アミューズメントエキスポ2026」に出展",
-      "date": "2026年11月2日 10時03分",
-      "url": "https://prtimes.jp/main/html/rd/p/000002015.000033034.html",
-      "source": "TOPPANホールディングス株式会社"
-    },
-    {
-      "title": "秋の味覚が巨大ぬいぐるみに！？全長約46cmの「きのこぬいぐるみ」がクレーンゲーム景品として登場！",
-      "date": "2026年11月2日 10時00分",
-      "url": "https://prtimes.jp/main/html/rd/p/000000374.000024989.html",
-      "source": "株式会社TOYO EVERYDAY HOLDINGS"
     }
   ],
   "history": [
+    {
+      "title": "街の身近なエンターテインメント「タイトーFステーション ジョイパーク泉ヶ丘店」12月19日（土） グランドオープン！",
+      "date": "13時間前",
+      "url": "https://prtimes.jp/main/html/rd/p/000000889.000041970.html",
+      "source": "株式会社タイトー",
+      "fetchedAt": "2026-12-16T19:46:31.873Z"
+    },
     {
       "title": "横須賀市クレーンゲーム専門店「キャッチ・ミー横須賀店」2026年12月25日（金）13時グランドオープン",
       "date": "20時間前",
@@ -1896,14 +1903,7 @@
       "url": "https://prtimes.jp/main/html/rd/p/000001143.000034930.html",
       "source": "株式会社GENDA GiGO Entertainment",
       "fetchedAt": "2026-06-05T12:36:18.302Z"
-    },
-    {
-      "title": "中国・上海のGiGO新戦略店舗が誕生「GiGO上海静安大悦城」2026年6月1日(月)グランドオープン！エンターテイメント・カルチャー・交流体験を融合した次世代総合エンタメ空間へ",
-      "date": "9時間前",
-      "url": "https://prtimes.jp/main/html/rd/p/000001140.000034930.html",
-      "source": "株式会社GENDA GiGO Entertainment",
-      "fetchedAt": "2026-06-01T15:55:44.248Z"
     }
   ],
-  "lastUpdated": "2026/12/16 9:43"
+  "lastUpdated": "2026/12/16 19:46"
 }
