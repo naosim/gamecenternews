@@ -1,8 +1,26 @@
 {
   "newStore": [
     {
+      "title": "開業わずか10カ月で来店客数100万人突破！北関東最大級のクレーンゲーム専門店「もってきーな」が年末年始のテレビ東京特番2番組に登場",
+      "date": "3時間前",
+      "url": "https://prtimes.jp/main/html/rd/p/000000001.000195958.html",
+      "source": "株式会社オー"
+    },
+    {
+      "title": "群馬県初出店！クレーンゲーム専門店「クレーン横丁 極(きわみ) 高崎店」12月19日（土）にグランドオープン",
+      "date": "15時間前",
+      "url": "https://prtimes.jp/main/html/rd/p/000001423.000060567.html",
+      "source": "株式会社イオンファンタジー"
+    },
+    {
+      "title": "親子で遊べるクレーンゲーム専門店「あそビレッジ 妙高店」、12月19日（土）10時オープン",
+      "date": "17時間前",
+      "url": "https://prtimes.jp/main/html/rd/p/000000003.000173051.html",
+      "source": "合同会社Gong"
+    },
+    {
       "title": "街の身近なエンターテインメント「タイトーFステーション ジョイパーク泉ヶ丘店」12月19日（土） グランドオープン！",
-      "date": "13時間前",
+      "date": "2026年12月16日 15時00分",
       "url": "https://prtimes.jp/main/html/rd/p/000000889.000041970.html",
       "source": "株式会社タイトー"
     },
@@ -209,54 +227,102 @@
       "date": "2026年11月5日 09時50分",
       "url": "https://prtimes.jp/main/html/rd/p/000000119.000152399.html",
       "source": "株式会社パレットグループ"
-    },
-    {
-      "title": "北海道初出店！クレーンゲーム専門店「クレーン横丁 極(きわみ)石狩緑苑台店」11月18日（水）にグランドオープン",
-      "date": "2026年11月2日 10時30分",
-      "url": "https://prtimes.jp/main/html/rd/p/000001377.000060567.html",
-      "source": "株式会社イオンファンタジー"
     }
   ],
   "other": [
     {
-      "title": "遊びを、もっと楽しく。暮らしを、もっと豊かに。",
+      "title": "【追加発表】「宇部まちじゅうエヴァンゲリオン2026」",
       "date": "8時間前",
+      "url": "https://prtimes.jp/main/html/rd/p/000000044.000125475.html",
+      "source": "宇部市"
+    },
+    {
+      "title": "天満最大の遊び場が屋上に誕生！歌って遊んで飲み放題！「ASOBeeeBAR」12月18日（金）16時オープン！",
+      "date": "13時間前",
+      "url": "https://prtimes.jp/main/html/rd/p/000000466.000017032.html",
+      "source": "株式会社TOAI"
+    },
+    {
+      "title": "『AION2』「シーズン2」が開幕！怒涛の連撃を放つ新クラス「ファイター」実装！新たなダンジョンやコンテンツも登場！12月のDAEVA LOOKBOOKからクリスマス限定の外形も登場！",
+      "date": "13時間前",
+      "url": "https://prtimes.jp/main/html/rd/p/000003126.000001868.html",
+      "source": "エヌ・シー・ジャパン株式会社"
+    },
+    {
+      "title": "2027年ヒット予測2位「クレーンゲーム」ブームはリアル会場へ！全国38件稼働の『人間クレーンゲーム』、導入先2位は意外にも「携帯ショップ」",
+      "date": "14時間前",
+      "url": "https://prtimes.jp/main/html/rd/p/000000061.000166643.html",
+      "source": "株式会社ワン･ステップ"
+    },
+    {
+      "title": "「みんなでつくる残したい仕事マップ」に寄せられた789件の「残したい仕事」を公開。「みんなのコメント」機能も追加",
+      "date": "14時間前",
+      "url": "https://prtimes.jp/main/html/rd/p/000000057.000049993.html",
+      "source": "ココホレジャパン株式会社"
+    },
+    {
+      "title": "Pearl Abyss、新作『ドケビ（DokeV）』の「開発状況アップデート：2026ゲームプレイ」映像を公開",
+      "date": "14時間前",
+      "url": "https://prtimes.jp/main/html/rd/p/000000569.000040769.html",
+      "source": "株式会社Pearl Abyss JP"
+    },
+    {
+      "title": "TVアニメ『ワールドトリガー』の限定プライズが登場！いつでも可愛くぬい撮りできる「ぬいぷりけmini」をモーリーファンタジー・PALOにて12月25日（金）より展開開始",
+      "date": "14時間前",
+      "url": "https://prtimes.jp/main/html/rd/p/000001425.000060567.html",
+      "source": "株式会社イオンファンタジー"
+    },
+    {
+      "title": "集めて楽しい、並べてかわいい！人気景品「とれトレポテト」に待望の新色ブラックが登場！",
+      "date": "15時間前",
+      "url": "https://prtimes.jp/main/html/rd/p/000000420.000024989.html",
+      "source": "株式会社TOYO EVERYDAY HOLDINGS"
+    },
+    {
+      "title": "北海道初、Les Millsの新プログラム「CEREMONY HYROX MAX」体験会を12月23日（水）に「ASTERA 札幌スタジオ」で開催",
+      "date": "15時間前",
+      "url": "https://prtimes.jp/main/html/rd/p/000000221.000010096.html",
+      "source": "ＳＤエンターテイメント"
+    },
+    {
+      "title": "遊びを、もっと楽しく。暮らしを、もっと豊かに。",
+      "date": "2026年12月16日 20時29分",
       "url": "https://prtimes.jp/main/html/rd/p/000000011.000168870.html",
       "source": "おたいちアミューズ株式会社"
     },
     {
       "title": "『酒処 鍋小屋 2027 supported by ダイショー』詳細決定 横浜赤レンガ倉庫にて1月16日（土）より開催 18種類の絶品ご当地鍋＆100種類超の日本酒を堪能",
-      "date": "15時間前",
+      "date": "2026年12月16日 13時00分",
       "url": "https://prtimes.jp/main/html/rd/p/000000275.000023251.html",
       "source": "株式会社横浜赤レンガ"
     },
     {
       "title": "「ジャンプフェスタ2027」に「システムサービス」「アイピーフォー」が出展決定！",
-      "date": "16時間前",
+      "date": "2026年12月16日 12時10分",
       "url": "https://prtimes.jp/main/html/rd/p/000000484.000046259.html",
       "source": "システムサービス株式会社"
     },
     {
       "title": "総額2,000万円分のクーポンがその場で当たる！PrizeON限定「『PrizeON4周年』キャンペーン」『Prize ON』対象店舗にて12月18日（金）スタート",
-      "date": "17時間前",
+      "date": "2026年12月16日 11時00分",
       "url": "https://prtimes.jp/main/html/rd/p/000000855.000016101.html",
       "source": "株式会社セガ フェイブ"
     },
     {
       "title": "玩具紹介YouTuber「レオンチャンネル」が初プライズ化！全メンバーカラーのデザインを再現した「レオンチャンネル ぬいぐるみチャーム」を12月25日（金）よりモーリーファンタジー・PALOで展開開始",
-      "date": "18時間前",
+      "date": "2026年12月16日 10時30分",
       "url": "https://prtimes.jp/main/html/rd/p/000001426.000060567.html",
       "source": "株式会社イオンファンタジー"
     },
     {
       "title": "おうち時間をもっと癒やしのひとときに！もこもこボディの「ねむねむ羊ぬいぐるみ」がエブリデイ限定で登場！",
-      "date": "18時間前",
+      "date": "2026年12月16日 10時00分",
       "url": "https://prtimes.jp/main/html/rd/p/000000419.000024989.html",
       "source": "株式会社TOYO EVERYDAY HOLDINGS"
     },
     {
       "title": "【2026年冬休みお出かけスポット】年末年始はクレーンゲームのテーマパーク「エブリデイ」へ！冬休み・年末年始の営業情報を公開！",
-      "date": "18時間前",
+      "date": "2026年12月16日 10時00分",
       "url": "https://prtimes.jp/main/html/rd/p/000000431.000024989.html",
       "source": "株式会社TOYO EVERYDAY HOLDINGS"
     },
@@ -1135,75 +1201,30 @@
       "date": "2026年11月4日 11時00分",
       "url": "https://prtimes.jp/main/html/rd/p/000000534.000159118.html",
       "source": "株式会社バンダイナムコエクスペリエンス"
-    },
-    {
-      "title": "「アミューズメントエキスポ2026」にフリューが出展！プライズやプリントシール機の展示内容を初公開",
-      "date": "2026年11月4日 11時00分",
-      "url": "https://prtimes.jp/main/html/rd/p/000002332.000005167.html",
-      "source": "フリュー株式会社"
-    },
-    {
-      "title": "『ソニックレーシング クロスワールド』にセガUFOキャッチャーオンラインコラボステッカーが登場！コラボを記念した限定景品も登場",
-      "date": "2026年11月4日 10時00分",
-      "url": "https://prtimes.jp/main/html/rd/p/000000854.000016101.html",
-      "source": "株式会社セガ フェイブ"
-    },
-    {
-      "title": "約59cmのビッグぬいぐるみがエブリデイ限定プライズとして登場 ～クレーンゲームのプロ・五十嵐直也氏監修、SNSでも映えるオリジナル景品～",
-      "date": "2026年11月4日 10時00分",
-      "url": "https://prtimes.jp/main/html/rd/p/000000376.000024989.html",
-      "source": "株式会社TOYO EVERYDAY HOLDINGS"
-    },
-    {
-      "title": "株式会社クラックスから「mojojojo」の新作プライズ全5アイテムが2026年11月より登場予定！",
-      "date": "2026年11月4日 10時00分",
-      "url": "https://prtimes.jp/main/html/rd/p/000000013.000132826.html",
-      "source": "株式会社クラックス"
-    },
-    {
-      "title": "株式会社クラックスから「おぱんちゅうさぎ」「んぽちゃむ」の新作プライズが2026年11月より登場予定！",
-      "date": "2026年11月4日 10時00分",
-      "url": "https://prtimes.jp/main/html/rd/p/000000014.000132826.html",
-      "source": "株式会社クラックス"
-    },
-    {
-      "title": "思わず二度見する巨大ピザ!? もちふわ食感ならぬ“もちふわ触感”の「エブリデイピザ ぬいぐるみ」が新登場！",
-      "date": "2026年11月3日 10時00分",
-      "url": "https://prtimes.jp/main/html/rd/p/000000375.000024989.html",
-      "source": "株式会社TOYO EVERYDAY HOLDINGS"
-    },
-    {
-      "title": "韓国のビューティー・ファッション・ライフスタイルブランドが集結！「SOBUNE × SEOUL LIFE in OMOTESANDO」",
-      "date": "2026年11月3日 08時00分",
-      "url": "https://prtimes.jp/main/html/rd/p/000000001.000193802.html",
-      "source": "Sobune"
-    },
-    {
-      "title": "ブラックフライデーに合わせたモノクロカラーのGiGO限定景品が登場！モンチッチ×GiGOキャンペーン開催のお知らせ",
-      "date": "2026年11月2日 15時00分",
-      "url": "https://prtimes.jp/main/html/rd/p/000001221.000034930.html",
-      "source": "株式会社GENDA GiGO Entertainment"
-    },
-    {
-      "title": "勝利の女神：NIKKE×GiGOキャンペーン「ホワイト・オータム」開催のお知らせ",
-      "date": "2026年11月2日 12時00分",
-      "url": "https://prtimes.jp/main/html/rd/p/000001220.000034930.html",
-      "source": "株式会社GENDA GiGO Entertainment"
-    },
-    {
-      "title": "athletia＜アスレティア＞、@cosme TOKYO1階にてPOP UPイベントを開催。人気のオードパルファンを展開する他、限定ホリデーキットを先行発売。",
-      "date": "2026年11月2日 12時00分",
-      "url": "https://prtimes.jp/main/html/rd/p/000000533.000014787.html",
-      "source": "株式会社エキップ"
-    },
-    {
-      "title": "『きゅるりんってしてみて』限定プライズ・カプセルトイ第二弾！「ボイス入りぬいぐるみマスコットポーチ」や「フェイスポーチ」「フィンガーパペット」を11/６（金）よりモーリーファンタジー・PALOにて展開",
-      "date": "2026年11月2日 11時30分",
-      "url": "https://prtimes.jp/main/html/rd/p/000001374.000060567.html",
-      "source": "株式会社イオンファンタジー"
     }
   ],
   "history": [
+    {
+      "title": "開業わずか10カ月で来店客数100万人突破！北関東最大級のクレーンゲーム専門店「もってきーな」が年末年始のテレビ東京特番2番組に登場",
+      "date": "3時間前",
+      "url": "https://prtimes.jp/main/html/rd/p/000000001.000195958.html",
+      "source": "株式会社オー",
+      "fetchedAt": "2026-12-17T16:17:14.570Z"
+    },
+    {
+      "title": "群馬県初出店！クレーンゲーム専門店「クレーン横丁 極(きわみ) 高崎店」12月19日（土）にグランドオープン",
+      "date": "15時間前",
+      "url": "https://prtimes.jp/main/html/rd/p/000001423.000060567.html",
+      "source": "株式会社イオンファンタジー",
+      "fetchedAt": "2026-12-17T16:17:14.570Z"
+    },
+    {
+      "title": "親子で遊べるクレーンゲーム専門店「あそビレッジ 妙高店」、12月19日（土）10時オープン",
+      "date": "17時間前",
+      "url": "https://prtimes.jp/main/html/rd/p/000000003.000173051.html",
+      "source": "合同会社Gong",
+      "fetchedAt": "2026-12-17T16:17:14.570Z"
+    },
     {
       "title": "街の身近なエンターテインメント「タイトーFステーション ジョイパーク泉ヶ丘店」12月19日（土） グランドオープン！",
       "date": "13時間前",
@@ -1882,28 +1903,7 @@
       "url": "https://prtimes.jp/main/html/rd/p/000000005.000168870.html",
       "source": "おたいちアミューズ株式会社",
       "fetchedAt": "2026-06-25T12:19:57.586Z"
-    },
-    {
-      "title": "【沖縄初出店】フードもゲームもプリも“ぜんぶ映える”アミューズメント空間「Feedy Diner & Arcade」がイオン南風原店に7月下旬オープン予定！",
-      "date": "9時間前",
-      "url": "https://prtimes.jp/main/html/rd/p/000001276.000060567.html",
-      "source": "株式会社イオンファンタジー",
-      "fetchedAt": "2026-06-22T15:23:08.477Z"
-    },
-    {
-      "title": "北東北地方初出店！クレーンゲーム専門店「クレーン横丁 極(きわみ)五所川原店」7月1日(水)にグランドオープン",
-      "date": "12時間前",
-      "url": "https://prtimes.jp/main/html/rd/p/000001269.000060567.html",
-      "source": "株式会社イオンファンタジー",
-      "fetchedAt": "2026-06-19T13:34:08.592Z"
-    },
-    {
-      "title": "長崎県初！GiGOのクレーンゲーム専門店が大村市に誕生「GiGOクレーンゲームオアシス サンスパおおむら」2026年6月13日(土)10時グランドオープン",
-      "date": "6時間前",
-      "url": "https://prtimes.jp/main/html/rd/p/000001143.000034930.html",
-      "source": "株式会社GENDA GiGO Entertainment",
-      "fetchedAt": "2026-06-05T12:36:18.302Z"
     }
   ],
-  "lastUpdated": "2026/12/17 2:06"
+  "lastUpdated": "2026/12/17 16:17"
 }
