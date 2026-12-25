@@ -1,8 +1,14 @@
 {
   "newStore": [
     {
+      "title": "地域最大級！香川県で2店舗目のGiGOのクレーンゲーム専門店が誕生「GiGOクレーンゲームオアシス イオンモール高松」2026年12月25日(金)グランドオープン",
+      "date": "10時間前",
+      "url": "https://prtimes.jp/main/html/rd/p/000001253.000034930.html",
+      "source": "株式会社GENDA GiGO Entertainment"
+    },
+    {
       "title": "クレーンゲームの楽しさを長野駅前に！「クレーンパラダイス長野駅前店」オープン！",
-      "date": "8時間前",
+      "date": "2026年12月24日 17時40分",
       "url": "https://prtimes.jp/main/html/rd/p/000000008.000181911.html",
       "source": "株式会社共和コーポレーション"
     },
@@ -227,24 +233,30 @@
       "date": "2026年11月16日 13時00分",
       "url": "https://prtimes.jp/main/html/rd/p/000001388.000060567.html",
       "source": "株式会社イオンファンタジー"
-    },
-    {
-      "title": "卵も野菜も景品に！ フタバ図書 TSUTAYA アルティ福山店に「クレーンマーケット」オープン",
-      "date": "2026年11月13日 13時00分",
-      "url": "https://prtimes.jp/main/html/rd/p/000000006.000125268.html",
-      "source": "株式会社フタバ図書"
     }
   ],
   "other": [
     {
-      "title": "『MIRESI』×「PPE」コミケ109（C109）えなこ、東雲うみら総勢14名の人気コスプレイヤーの出演スケジュールを公開！",
+      "title": "【フライングタイガー】12月26日（土）より『ウィンターセール』開催！さらに人気の「ミニクレーンゲーム」＆「女王様のクッキー」が期間限定特別プライスに！",
       "date": "14時間前",
+      "url": "https://prtimes.jp/main/html/rd/p/000000279.000119592.html",
+      "source": "Zebra Japan株式会社"
+    },
+    {
+      "title": "JR大分駅前で年末の運試し！12月26日・27日、あるあるCityおおいた分校で開催",
+      "date": "17時間前",
+      "url": "https://prtimes.jp/main/html/rd/p/000000520.000049635.html",
+      "source": "APAMAN"
+    },
+    {
+      "title": "『MIRESI』×「PPE」コミケ109（C109）えなこ、東雲うみら総勢14名の人気コスプレイヤーの出演スケジュールを公開！",
+      "date": "2026年12月24日 12時00分",
       "url": "https://prtimes.jp/main/html/rd/p/000000260.000137745.html",
       "source": "Smilegate, Inc., Megaport Branch"
     },
     {
       "title": "ニラク・ジー・シー・ホールディングス、新規事業「とっチャレ」を始動",
-      "date": "17時間前",
+      "date": "2026年12月24日 08時30分",
       "url": "https://prtimes.jp/main/html/rd/p/000000111.000011834.html",
       "source": "株式会社ニラク"
     },
@@ -1189,21 +1201,16 @@
       "date": "2026年11月13日 17時00分",
       "url": "https://prtimes.jp/main/html/rd/p/000000324.000085936.html",
       "source": "株式会社サイバーエージェント アニメ＆IP事業本部"
-    },
-    {
-      "title": "『ANIMAX MUSIX 2026』×『トレバ』コラボ開催！",
-      "date": "2026年11月13日 15時00分",
-      "url": "https://prtimes.jp/main/html/rd/p/000000425.000113626.html",
-      "source": "サイバーステップホールディングス"
-    },
-    {
-      "title": "Web広告のCPA高騰・棚獲得に悩むマーケ担当者必見。大型商業施設「サントムーン柿田川」全体をメディア化した、売場連動型リアルプロモーションの全貌を公開。",
-      "date": "2026年11月13日 14時03分",
-      "url": "https://prtimes.jp/main/html/rd/p/000000023.000130255.html",
-      "source": "株式会社シード"
     }
   ],
   "history": [
+    {
+      "title": "地域最大級！香川県で2店舗目のGiGOのクレーンゲーム専門店が誕生「GiGOクレーンゲームオアシス イオンモール高松」2026年12月25日(金)グランドオープン",
+      "date": "10時間前",
+      "url": "https://prtimes.jp/main/html/rd/p/000001253.000034930.html",
+      "source": "株式会社GENDA GiGO Entertainment",
+      "fetchedAt": "2026-12-25T17:03:56.080Z"
+    },
     {
       "title": "クレーンゲームの楽しさを長野駅前に！「クレーンパラダイス長野駅前店」オープン！",
       "date": "8時間前",
@@ -1896,14 +1903,7 @@
       "url": "https://prtimes.jp/main/html/rd/p/000005894.000013450.html",
       "source": "株式会社カプコン",
       "fetchedAt": "2026-07-10T12:23:52.542Z"
-    },
-    {
-      "title": "島根県に18年ぶりのゲームセンター出店 「namcoイオンモール出雲店」7月17日(金)オープン　新ブランドデザインを導入",
-      "date": "9時間前",
-      "url": "https://prtimes.jp/main/html/rd/p/000000434.000159118.html",
-      "source": "株式会社バンダイナムコエクスペリエンス",
-      "fetchedAt": "2026-07-08T11:45:30.402Z"
     }
   ],
-  "lastUpdated": "2026/12/25 2:15"
+  "lastUpdated": "2026/12/25 17:03"
 }
